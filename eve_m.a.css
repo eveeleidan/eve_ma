@@ -1,0 +1,1022 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ========================================
+🌸 нет тела нет дела
+======================================== */
+
+* {
+	font-family: "Exo 2", sans-serif;
+	outline: 0;
+}
+
+body.bodybg {
+	background: url(https://i1.beon.fun/27/80/8027/41/2048141/diz1.jpg) no-repeat center center / cover fixed;
+}
+
+#app {
+	padding: 0;
+}
+
+.py-4 {
+	width: 90%;
+	margin: auto;
+}
+
+.content {
+	width: 85%;
+	padding: 50px;
+	padding-top: 25px;
+}
+
+.container-fluid {
+	padding-left: 0;
+}
+
+.container-fluid .row {
+	margin-left: -15px !important;
+}
+
+.container-fluid.mt-5 {
+	margin-top: 0 !important;
+	padding-left: 0 !important;
+}
+
+a,
+div,
+span[data-target="#deleteconfirmmodal"] {
+	color: #858585;
+	transition: .4s;
+}
+
+a:hover,
+span[data-target="#deleteconfirmmodal"]:hover {
+	color: #811d1d;
+	transition: .4s;
+}
+
+span[data-target="#deleteconfirmmodal"] {
+	cursor: pointer;
+}
+
+::selection {
+	background: #ccc;
+	color: #000;
+}
+
+a.user::before,
+a.post-title-user::before,
+a[href*="/users/"]::before {
+	content: none !important;
+	display: none !important;
+	background: none !important;
+}
+
+/* ========================================
+🌸 хлебни крощки
+======================================== */
+
+.crumbs {
+	background-color: #080808;
+	background-image: url(//https://i1.beon.fun/27/80/8027/61/2048161/navbarbg_dr-variant.png);
+	background-attachment: fixed;
+	background-position: center left;
+	background-repeat: repeat-x;
+	color: #811d1d;
+	border-radius: 3px;
+}
+
+div.crumbs {
+	margin-top: 0;
+	margin-bottom: 25px;
+	border-bottom: 1px solid #252525;
+	box-shadow: 0 1px 0 #252525 !important;
+}
+
+.datebg {
+	margin: 10px;
+	margin-left: auto !important;
+	max-width: fit-content;
+	padding: 4px;
+	background: #080808 !important;
+	color: #7d2c2c;
+	font-weight: 500;
+	font-size: 11px;
+	border-radius: 6px;
+	box-shadow: inset 0 0 0 1px #252525;
+}
+
+.alert-success {
+	font-size: 15px;
+	text-align: center;
+	color: #ddd;
+	background: #080808;
+	border: 1px solid #252525;
+	font-weight: 400;
+}
+
+/* ========================================
+🌸 постики каментики
+======================================== */
+
+.sign {
+	color: #b30a0a;
+}
+
+.post-title {
+	color: #811d1d;
+	text-decoration: none !important;
+}
+
+.post-content,
+.comment-content {
+    margin: 10px 10px 20px;
+}
+
+.post-text,
+.comment-base {
+	padding: 10px 15px;
+	min-height: 80px;
+	color: #811d1d;
+	background: url(https://i1.beon.fun/27/80/8027/22/2048222/diz1-kopiya.jpg) center fixed;
+	font-size: 14px;
+	margin-left: 25px;
+	position: relative;
+	border-radius: 4px;
+	border: 1px solid #430b0a;
+	box-shadow: 1px 1px 1px #430b0a;
+}
+
+div.post-text.comment-text {
+	color: #811d1d;
+	background: #070707;
+	margin-left: 0;
+}
+
+div.post-text.comment-text::before {
+	display: none;
+}
+
+.post-text:before,
+.comment-base:before {
+	content: "";
+	width: 0;
+	height: 0;
+	position: absolute;
+	left: -35px;
+	top: 20px;
+	filter: none;
+	color: #811d1d;
+	border: 15px solid transparent;
+	border-right: 20px solid #430b0a;
+}
+
+.post-header {
+	margin-left: 140px !important;
+	margin-right: 0 !important;
+	font-size: 11px;
+	border-radius: 4px 4px 0 0;
+	box-shadow: inset 0 -6px 0 #430b0a;
+	padding: 0 5px 1px;
+}
+
+.post-content > div:first-child {
+	margin-left: 146px !important;
+	margin-right: 0 !important;
+	font-size: 11px;
+	border-radius: 4px 4px 0 0;
+	box-shadow: inset 0 -6px 0 #430b0a;
+	padding: 0 5px 1px;
+}
+
+.comment-content > div:first-child {
+	background: url(https://i1.beon.fun/27/80/8027/22/2048222/diz1-kopiya.jpg) center fixed;
+	color: #811d1d;
+	margin-left: 140px !important;
+	margin-right: 0 !important;
+	font-size: 11px;
+	border-radius: 4px 4px 0 0;
+	box-shadow: inset 0 -6px 0 #430b0a;
+	padding: 0 5px 1px;
+}
+
+.post-title-date {
+	font-size: 9px;
+	color: grey;
+	padding-left: 0;
+}
+
+.post-title-user {
+	font-size: 13px;
+	margin-left: 3px;
+}
+
+.post-title,
+h1 {
+	text-decoration: none !important;
+}
+
+h2,
+.comment-box__message-partial.comment-content {
+	font-size: 12px;
+	text-align: center;
+	text-transform: lowercase;
+	font-family: consolas;
+}
+
+.post-content.blog_total_counter {
+	margin-left: 20px !important;
+	color: #bd1414;
+	font-size: 8px;
+	box-shadow: -4px 0 0 #430b0a;
+}
+
+.post-content.blog_total_counter h2 {
+	text-align: left !important;
+	text-transform: none;
+	font-family: 'Exo 2';
+}
+
+.quotation {
+	background: #dbdbdb00;
+	border-left: 2px solid #424242;
+	color: #a19999;
+	font-size: 10px;
+	font-weight: bold;
+	padding: 4px;
+	margin-left: 10px;
+	margin-bottom: 0;
+}
+
+
+/* ========================================
+🌸 форма к сожалению не для теста а для ответа
+======================================== */
+
+.textareabg {
+	background-color: #f8fafc00;
+	color: #7d2c2c;
+}
+
+textarea {
+	padding: 0 15px;
+	color: #fff;
+	font-size: 14px;
+	background: #080808;
+	border-radius: 4px;
+	border: 1px solid #252525;
+	box-shadow: 1px 1px 1px #252525;
+}
+
+form.messageform,
+form#messageform {
+	background: url(https://i1.beon.fun/27/80/8027/22/2048222/diz1-kopiya.jpg) center/cover no-repeat !important;
+	padding: 20px !important;
+	border: 1px solid #811d1d !important;
+}
+
+#newpostform > div:first-child {
+	display: none !important;
+}
+
+form.messageform p {
+	margin-bottom: 0;
+}
+
+div#newpostform br,
+div#newpostform br + br + p {
+	display: none;
+}
+
+.emj-dropdown {
+	padding: 0;
+}
+
+.emj-dropdown-content {
+	width: 50%;
+	height: 15%;
+	max-height: 200px;
+	background: #ccc;
+	border: 1px solid #00000070;
+}
+
+/* ========================================
+🌸 подвал с компотом
+======================================== */
+
+.bottombg {
+	background-image: none;
+	border: 0;
+	border-radius: 0;
+}
+
+/* ========================================
+🌸 официант меню
+======================================== */
+
+.left-menu {
+	width: 30%;
+	min-width: 300px;
+	margin-left: 50px;
+	padding: 0 1% 2%;
+	overflow-x: hidden;
+	border: none !important;
+}
+
+div.left-menu {
+	padding: 10px;
+	padding-top: 30px;
+}
+
+.left-menu > div {
+	background: url(https://i1.beon.fun/27/80/8027/22/2048222/diz1-kopiya.jpg) fixed;
+	color: #c5c5c5;
+	padding: 5px;
+	font-size: 14px;
+	line-height: normal;
+	margin-bottom: 20px;
+	border: 1px solid #252525;
+	border-radius: 4px;
+	box-shadow: 1px 1px 1px #252525;
+}
+
+.left-menu > div > h3 {
+	background-color: rgba(13, 13, 18, .8) !important;
+	color: #7d2c2c !important;
+	background-image: none;
+	border-radius: 3px 3px 2px 2px;
+}
+
+.left-menu__user-notification.left-menu__unread-message img + p {
+	font-size: 12px;
+	color: #ddd;
+	overflow: auto;
+	line-height: normal;
+	max-height: 50px;
+	margin-top: 8px;
+}
+
+.left-menu__unread-message img {
+	margin-top: -8px;
+	width: 50px;
+	height: 50px;
+	object-fit: cover;
+}
+
+.blog__gifts,
+.blog__iread,
+.blog__last-comments,
+.blog_total_counter,
+.blog__refferers {
+	display: none !important;
+}
+
+/* ========================================
+🌸 навбар без пива((
+======================================== */
+
+nav.navbar .pc-menu td {
+	text-align: center !important;
+}
+
+#app .navbar #navbarSupportedContent {
+	justify-content: center !important;
+}
+
+#app .navbar .navbar-nav.ml-auto {
+	margin-left: auto !important;
+	margin-right: auto !important;
+}
+
+#app .navbar .navbar-nav.ml-auto {
+	transform: none;
+	position: relative;
+	left: -60px;
+}
+
+nav.navbar {
+	background-color: rgba(0, 0, 0, .6);
+	background-image: url(https://i1.beon.fun/27/80/8027/42/2048142/navbarbg2.png);
+	background-attachment: scroll;
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	color: #811d1d !important;
+	border-radius: 3px;
+}
+
+nav.navbar a {
+	color: #811d1d !important;
+}
+
+nav.navbar a:hover {
+	color: #494a50 !important;
+}
+
+.bg-white {
+	border-bottom: 1px solid #252525;
+	box-shadow: inset 0 -4px 0 #252525 !important;
+}
+
+.navbar-brand {
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.navbar-light .navbar-brand,
+.navbar-light .navbar-brand:focus,
+.navbar-light .navbar-brand:hover {
+	color: #811d1d;
+}
+
+.navbar-light .navbar-nav .nav-link {
+	color: #000;
+	font-size: 20px;
+}
+
+.pc-menu a {
+	font-size: 11px;
+	color: #ddd !important;
+	transition: .3s;
+}
+
+.pc-menu a:hover {
+	color: #757575 !important;
+}
+
+/* ========================================
+🌸 ава4ки
+======================================== */
+
+.post-avatar img {
+	border: 4px solid #430b0a;
+}
+
+.avatar-select-list {
+	background: transparent;
+	text-align: center;
+	overflow-y: scroll;
+}
+
+.avatar-select-label {
+	margin: 2px;
+	border: 2px solid transparent;
+	transition: .1s;
+}
+
+.avatar-select-label-selected {
+	border: 2px solid #5f5f5f;
+	transition: .2s;
+}
+
+.avatars-fullscreen-link-wrapper {
+	background: #080808;
+	border: 1px solid #252525;
+	box-shadow: 1px 1px 1px #252525;
+}
+
+.avatars-fullscreen-link-wrapper a {
+	color: #ddd;
+}
+
+/* ========================================
+🌸 ненавижу жать на кнопки
+======================================== */
+
+input,
+select,
+.btn-outline-primary,
+.textareabg input[type="submit"],
+.textareabg input[type="button"],
+button.btn.btn-secondary,
+button.btn.btn-primary,
+input.w-100.input-tags,
+input.w-100.input-mood,
+input.w-100.input-music,
+input.w-100.input-want {
+	background: #080808;
+	border: 1px solid #252525;
+	color: #b60c0b;
+	font-size: 14px;
+	cursor: pointer;
+	font-family: "Play", sans-serif;
+	transition: .4s;
+}
+
+[type=submit],
+.btn-outline-primary,
+.textareabg input[type="button"],
+button.btn.btn-secondary,
+button.btn.btn-primary {
+	background: #080808;
+	border: 1px solid #252525;
+	color: #ddd;
+	cursor: pointer;
+	transition: .4s;
+}
+
+input:hover,
+select:hover,
+.btn-outline-primary:hover,
+.textareabg input[type="submit"]:hover,
+.textareabg input[type="button"]:hover,
+button.btn.btn-secondary:hover,
+button.btn.btn-primary:hover,
+input.w-100.input-tags:hover,
+input.w-100.input-mood:hover,
+input.w-100.input-music:hover,
+input.w-100.input-want:hover {
+	color: #757575;
+	transition: .2s;
+}
+
+[type=submit]:hover,
+.btn-outline-primary:hover,
+.textareabg input[type="button"]:hover,
+button.btn.btn-secondary:hover,
+button.btn.btn-primary:hover {
+	background: #cccccc60;
+	transition: .4s;
+}
+
+.form__show-avatars {
+	display: block;
+	background: #080808;
+	position: relative;
+	border-radius: 4px;
+	border: 1px solid #252525;
+	box-shadow: 1px 1px 1px #252525;
+	margin-left: 3px;
+	margin-right: 3px;
+}
+
+
+/* ========================================
+🌸 модало4чка
+======================================== */
+
+.modal-content {
+	border: 2px solid #222;
+	background: #242424;
+}
+
+.modal-header {
+	border-bottom: none;
+}
+
+.modal-footer {
+	border-top: none;
+}
+
+.modal-body {
+	color: #000;
+	position: relative;
+}
+
+#usermenu {
+	border-radius: 0 10px 10px;
+	padding: 10px;
+	display: none;
+	position: absolute;
+	background-color: #080808;
+	top: -99999px;
+	border: 1px solid #252525;
+}
+
+.user_footer,
+.div_user_img {
+	border: 2px solid #ccc;
+}
+
+/* ========================================
+🌸 теги какое тупое слово
+======================================== */
+
+.tag_bar {
+	margin-top: 3px;
+	margin-bottom: 3px;
+}
+
+.tag_bar > span {
+	display: inline-block;
+	min-width: 15px;
+}
+
+.tag_bar > span:hover {
+	color: #ccc;
+	transition: .3s;
+}
+
+.tag:before {
+	content: '#';    
+	font-size: 10px;
+	margin-right: 2px;
+	color: #777;
+}
+
+/* ========================================
+🌸 пагинация и стрелачки
+======================================== */
+
+.pagination-goto {
+	display: none;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"] {
+	font-size: 0;
+	text-shadow: unset !important;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"]:before {
+	content: '\25B2';
+	font-size: 16px;
+	width: 30px;
+	height: 30px;
+	position: fixed;
+	color: #ddd;
+	right: 20px;
+	bottom: 467px;
+	border: 1px solid #222;
+	background: #080808;
+	padding-left: 6px;
+	padding-bottom: 2px;
+	border-radius: 5px;
+	z-index: 8;
+	transition: .3s;
+}
+
+[href="#footer"] {
+	font-size: 0;
+}
+
+[href="#footer"]:before {
+	content: '\25BC';
+	font-size: 16px;
+	width: 30px;
+	height: 30px;
+	position: fixed;
+	color: #ddd;
+	right: 20px;
+	bottom: 415px;
+	border: 1px solid #252525;
+	background: #080808;
+	padding-left: 6px;
+	padding-top: 2px;
+	border-radius: 5px;
+	z-index: 7;
+	transition: .3s;
+}
+
+[onclick="window.scroll({top: 0,behavior: 'smooth'})"]:hover:before,
+[href="#footer"]:hover:before {
+	color: #000 !important;
+	background: #ccc;
+	transition: .3s;
+}
+
+.py-4 + .crumbs {
+	display: none;
+}
+
+/* ========================================
+🌸 музыка наааасс связалааа
+======================================== */
+
+div#beon-fnplayer {
+	padding: 5px;
+	background: transparent;
+}
+
+#fnplayer-slider > span {
+	font-size: 0px !important;
+}
+
+#fnplayer-slider {
+	height: 2px;
+	background-color: #2f2f2f !important;
+}
+
+#fnplayer-slider-inner {
+	height: 2px;
+	width: 0%;
+	background-color: #7b0a09;
+}
+
+#fnplayer-volume {
+	height: 2px;
+	background-color: #2f2f2f;
+}
+
+#fnplayer-volume-inner {
+	height: 2px;
+	width: 100%;
+	background-color: #7b0a09 !important;
+}
+
+#fnplayer-volume-mask {
+	border: none !important;
+}
+
+#fnplayer-stop {
+	border: 0;
+	background: #7b0a09 !important;
+	border-radius: 10px;
+	margin-bottom: 1px;
+}
+
+#fnplayer-play {
+	border-color: transparent transparent transparent #7b0a09 !important;
+	margin-bottom: 1px;
+}
+
+#fnplayer-stop:hover {
+	background: #cf0c0d !important;
+}
+
+#fnplayer-play:hover {
+	border-color: transparent transparent transparent #cf0c0d !important;
+}
+
+#fnplayer-volume-inner,
+#fnplayer-volume-mask {
+	border-color: #7b0a09 !important;
+}
+
+/* ========================================
+🌸 скролл
+======================================== */
+
+::-webkit-scrollbar {
+	height: 10px;
+	width: 10px;
+	background: #0e0e0e;
+	border: 1px solid #252525;
+}
+
+::-webkit-scrollbar-thumb {
+	height: 12px;
+	width: 12px;
+	background-color: #252525;
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background-color: #252525;
+	transition: all .3s linear;
+}
+
+/* ========================================
+🌸 всякая фигня
+======================================== */
+
+span.comments_count span {
+	font-size: 0;
+}
+
+span.comments_count span:before {
+	content: "\f075";
+	font-size: 14px;
+	font-family: 'Font Awesome 5 Free';
+	padding-left: 3px;
+}
+
+.comments_count a {
+	font-size: 12px !important;
+	padding-left: 5px;
+}
+
+.comment-text + div {
+	position: sticky;
+	top: 100%;
+	padding-left: 10px;
+	transition: .3s;
+}
+
+.row.w-100 {
+	position: sticky;
+	top: 100%;
+	margin: auto;
+}
+
+.row {
+	align-items: flex-end;
+}
+
+.post-opt [style="font-size: 1rem;"] {
+	font-size: 14px !important;
+}
+
+.post-row .fas,
+.comment-row .fas {
+	font-family: 'Font Awesome 5 Free';
+	font-weight: 900;
+	color: #000;
+}
+
+.liked .fas,
+.reposted .fas,
+.bookmarked .fas {
+	color: #ff0000 !important;
+}
+
+.fa-retweet::before,
+.fa-bookmark::before,
+.fa-exclamation-triangle::before,
+.fa-quote-left::before {
+	color: #ddd;
+	padding: 3px;
+	transition: .5s;
+}
+
+.fa-heart:hover:before,
+.fa-retweet:hover:before,
+.fa-bookmark:hover:before,
+.fa-exclamation-triangle:hover:before,
+.fa-quote-left:hover:before {
+	color: #757575;
+	cursor: pointer;
+	transition: .2s;
+}
+
+[class="post-opt col-12 col-md-6"] span,
+.post-opt a,
+[onclick="deleteComment(this)"] {
+	color: #ddd;
+	transition: .3s;
+}
+
+[class="post-opt col-12 col-md-6"] span:hover,
+.post-opt a:hover,
+[onclick="deleteComment(this)"]:hover {
+	color: #757575;
+	cursor: pointer;
+	transition: .3s;
+}
+
+.col-12 {
+	padding-left: 8px;
+	font-size: .80rem;
+}
+
+.modal-body {
+	color: #ddd;
+}
+
+.avatars-fullscreen-link-wrapper a {
+	color: #ddd !important;
+}
+
+
+/* ========================================
+📱 мобило4ка
+======================================== */
+
+@media (max-width: 700px) {
+
+.left-menu {
+	flex-flow: column;
+        display: flex;
+}
+
+.left-menu:before {
+	content: '';
+        display: block;
+        height: 200px;
+        background: url(https://i1.beon.fun/27/80/8027/22/2048222/diz1-kopiya.jpg) no-repeat center;
+        background-size: cover;
+        border-bottom: 2px solid #1c1c1c;
+        margin-bottom: 20px;
+        border-radius: 4px;
+        border: 1px solid #1c1c1c;
+        box-shadow: 1px 1px 1px #1c1c1c;
+}
+
+.blog__about:before {
+        display: none !important;
+}
+
+#app,
+.left-menu,
+.content {
+        width: 100% !important;
+}
+
+.content {
+        padding: 0 !important;
+}
+
+.left-menu > div.mobile_open_menu > h3 {
+        background-color: #0e0e0e;
+        color: #ddd;
+        font-weight: bold;
+        font-size: 20px !important;
+}
+
+.menu__box {
+        background-color: #080808;
+        margin-top: 50px !important;
+        width: 70% !important;
+        height: 70% !important;
+        border: 1px solid #171717;
+}
+
+.menu__btn > span,
+.menu__btn > span::before,
+.menu__btn > span::after {
+        background-color: #ddd;
+}
+
+.menu__item {
+        color: #ddd;
+        font-size: 15px;
+}
+
+.post-text:before,
+.comment-base:before {
+        filter: none !important;
+        border: 10px solid transparent !important;
+        border-right: 15px solid #1a1a1a !important;
+        color: #811d1d;
+        left: -25px !important;
+}
+
+.post-text,
+.comment-base {
+        margin-left: 15px !important;
+}
+
+    .post-content > div:first-child,
+    .comment-content > div:first-child,
+    .post-header {
+        display: contents !important;
+    }
+
+    .post-title,
+    h1 {
+        display: block !important;
+    }
+
+    .post-avatar img {
+        width: 70px !important;
+    }
+
+    .form__show-avatars {
+        display: block;
+        background: #080808;
+        position: relative;
+        border-radius: 4px;
+        border: 1px solid #252525;
+        box-shadow: 1px 1px 1px #252525;
+        margin-left: 3px;
+        margin-right: 3px;
+    }
+
+    [onclick="window.scroll({top: 0,behavior: 'smooth'})"]:before {
+        bottom: 58px !important;
+    }
+
+    .fas,
+    .far {
+        font-size: .9rem !important;
+        padding: 0 !important;
+    }
+
+    .tag_bar > * {
+        padding: 0 !important;
+    }
+
+    span.comments_count span::before {
+        font-size: 12px !important;
+    }
+
+    span.comments_count a {
+        font-size: 14px !important;
+        margin-right: -20px !important;
+    }
+
+    span.post-title-date + span {
+        font-size: 0 !important;
+    }
+
+    [src="//beon.fun/i/offline.png"],
+    [src="//beon.fun/i/online.png"],
+    [src="/i/blog.png"],
+    [src="/i/offline.png"],
+    [src="/i/user.png"],
+    .pagination-goto,
+    .left-menu__friends,
+    .left-menu__unread-message img.flag,
+    .user:before,
+    .text-center img {
+        display: none !important;
+    }
+
+    .avatars-fullscreen-link-wrapper {
+        background: #080808;
+        width: 98%;
+        margin: auto;
+    }
+
+    .avatars-fullscreen-link-wrapper a {
+        color: #ddd !important;
+    }
+}
